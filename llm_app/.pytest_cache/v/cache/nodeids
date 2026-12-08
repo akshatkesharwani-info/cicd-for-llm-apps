@@ -1,0 +1,8 @@
+[
+  "tests/test_app.py::test_attack_is_blocked",
+  "tests/test_app.py::test_find_docs_refund",
+  "tests/test_app.py::test_llm_failure_falls_back",
+  "tests/test_app.py::test_prompt_has_question_and_source",
+  "tests/test_app.py::test_result_has_all_fields",
+  "tests/test_app.py::test_unknown_question_gives_fallback"
+]
